@@ -14,3 +14,4 @@ An open source framework fully developed in R to carry out consensus guided deci
  In many GDM situations, especially those involving a large number of alternatives to choose from conflicting and dynamic sources of information, some of the decision makers could not efficiently express their opinions over all the available options, and sometimes it is necessary to deal with incomplete information, being necessary to try to **estimate the missing information** since it could be very valuable for the decision making process. In such a way, the system is able to deal with this uncertainty.
 
 It carries out a number of **consensus round to obtain a solution accepted by all the decision makers**  and provides the best alternative using well known decision making algorithms.
+
